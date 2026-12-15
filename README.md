@@ -1,16 +1,31 @@
-# React + Vite
+# Job application tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React app for keeping job applications and resumes organized. This is a public demo, and all the data in it is made up.
 
-Currently, two official plugins are available:
+## What it does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add a job application
+- Move it through its stages: Applied, Screen, Interview, Offer, Rejected
+- Keep a small library of resumes and pick one for each application
+- Save your changes in the browser, so they're still there after a refresh
 
-## React Compiler
+## Why I built it
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+When you're applying for different kinds of roles, it helps to know where each application stands and which resume goes with it. My original tracker holds my real information and stays private. Claude built that one, then walked me through building this version myself.
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React, JavaScript, CSS, Vite and ESLint, written in Zed.
+
+## Run it yourself
+
+You'll need [Node.js](https://nodejs.org) installed.
+
+```bash
+git clone https://github.com/jensmergg/job-tracker-demo.git
+cd job-tracker-demo
+npm install
+npm run dev
+```
+
+Then open the local address shown in your terminal.
